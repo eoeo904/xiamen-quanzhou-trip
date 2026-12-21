@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>耍起第一站 · 厦门泉州 4 天 3 夜</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;500;700&family=Baloo+2:wght@600;800&display=swap">
+<style>
+:root{
+  --cream:#FFF9F4;--paper:#FFFFFF;
+  --pink:#FF8FB1;--pink-soft:#FFE4ED;--pink-deep:#F2618D;
+  --blue:#7FB0F0;--blue-soft:#E3EFFD;
+  --mint:#3FCFAB;--mint-soft:#DBF7EF;
+  --butter:#FFC94D;--butter-soft:#FFF2D2;
+  --lav:#AE9BF0;--lav-soft:#EDE7FE;
+  --ink:#4B3B46;--muted:#9C8A96;--line:#F4E1E9;
+  --r:24px;
+  --pop:0 4px 0 #F6E3EB, 0 14px 30px -18px rgba(75,59,70,.28);
+  --pop2:0 3px 0 #F6E3EB;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);line-height:1.7;background:
+  radial-gradient(circle at 8% 4%, #FFE9F0 0, rgba(255,233,240,0) 38%),
+  radial-gradient(circle at 92% 12%, #E4F0FE 0, rgba(228,240,254,0) 34%),
+  radial-gradient(circle at 50% 96%, #E4F9F2 0, rgba(228,249,242,0) 40%),
+  var(--cream);
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"ZCOOL KuaiLe","Baloo 2","Noto Sans SC",sans-serif;margin:0;font-weight:400;letter-spacing:.02em}
+p{margin:0}a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:60;background:rgba(255,249,244,.92);backdrop-filter:blur(12px);
+  border-bottom:2px dashed var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;align-items:center;padding-top:8px;padding-bottom:8px}
+nav .wrap::-webkit-scrollbar{display:none}
+nav .brand{font-family:"Baloo 2",sans-serif;font-weight:800;font-size:15px;white-space:nowrap;
+  margin-right:10px;padding:5px 14px;border-radius:999px;background:var(--pink-soft);color:var(--pink-deep);
+  border:2px solid #FFD3E1;transform:rotate(-2deg)}
+nav a.tab{flex:0 0 auto;padding:6px 13px;font-size:13px;border-radius:999px;color:#8B7885;
+  border:2px solid transparent;white-space:nowrap;transition:.18s;font-weight:500}
+nav a.tab:hover{background:#FFF0F6;color:var(--pink-deep)}
+nav a.tab.on{background:#fff;border-color:var(--pink);color:var(--pink-deep);
+  box-shadow:0 3px 0 #FFD3E1;font-weight:700}
+
+@media(max-width:640px){
+  nav .brand{display:none}
+  nav .wrap{gap:3px;padding-left:10px;padding-right:10px}
+  nav a.tab{padding:6px 9px;font-size:12px}
+}
+@media(max-width:400px){ nav a.tab{padding:6px 7px;font-size:11.5px} }
+
+/* ---------- views ---------- */
+.view{display:none}
+.view.on{display:block;animation:bob .4s cubic-bezier(.34,1.4,.5,1)}
+@keyframes bob{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:46px 0 30px;overflow:hidden}
+.hero .wrap{position:relative;z-index:2}
+.tape{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);
+  border-radius:999px;padding:6px 16px;font-size:12px;color:var(--muted);box-shadow:var(--pop2);
+  transform:rotate(-1.5deg)}
+.hero h1{font-size:clamp(38px,7.4vw,76px);line-height:1.1;margin:20px 0 6px;letter-spacing:.01em}
+.hero h1 .ln{display:block}
+.hero h1 em{font-style:normal;background:linear-gradient(180deg,transparent 62%,#FFD9E6 62%);
+  padding:0 6px;border-radius:4px}
+.hero h1 .c1{color:var(--pink-deep)} .hero h1 .c2{color:var(--mint)}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:7px 14px;font-size:12.5px;
+  border:2px solid #FFD9E6;background:#fff;box-shadow:var(--pop2);font-weight:500}
+.chip i{font-style:normal;font-size:14px}
+.chip.p{background:var(--pink-soft);border-color:#FFC9DA}
+.chip.b{background:var(--blue-soft);border-color:#C9E0FB}
+.chip.m{background:var(--mint-soft);border-color:#B9EDE0}
+.chip.y{background:var(--butter-soft);border-color:#FFE2A6}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;z-index:0}
+.b1{width:220px;height:220px;background:#FFE0EB;top:-60px;right:-40px}
+.b2{width:150px;height:150px;background:#DDF2FF;top:110px;right:120px}
+.b3{width:120px;height:120px;background:#DEF7EE;bottom:-40px;left:-30px}
+.stk{position:absolute;font-size:34px;z-index:1;animation:fl 5s ease-in-out infinite}
+.s1{top:24px;right:70px;transform:rotate(12deg)}
+.s2{top:120px;right:26px;font-size:26px;animation-delay:1.2s;transform:rotate(-14deg)}
+.s3{bottom:14px;right:150px;font-size:24px;animation-delay:2.1s}
+.s4{top:16px;left:46%;font-size:22px;animation-delay:.6s;opacity:.85}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(8deg)}50%{transform:translateY(-10px) rotate(-6deg)}}
+
+/* ---------- home ---------- */
+.homepad{padding:10px 0 60px}
+.sec-t{display:flex;align-items:center;gap:8px;font-family:"ZCOOL KuaiLe",sans-serif;font-size:17px;
+  color:var(--pink-deep);margin:16px 0 14px}
+.sec-t:after{content:"";flex:1;height:2px;background:repeating-linear-gradient(90deg,#FFD9E6 0 8px,transparent 8px 14px)}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dcard{position:relative;background:#fff;border:2px solid var(--line);border-radius:var(--r);
+  padding:22px 20px 46px;box-shadow:var(--pop);transition:.2s;display:block;overflow:hidden}
+.dcard:hover{transform:translateY(-4px) rotate(-.6deg);border-color:#FFC9DA}
+.dcard .emo{position:absolute;right:14px;top:12px;font-size:30px;filter:saturate(1.1)}
+.dcard .dt{display:inline-block;font-size:12px;font-weight:700;padding:3px 11px;border-radius:999px;
+  background:var(--pink-soft);color:var(--pink-deep);margin-bottom:10px}
+.dcard h3{font-size:20px;line-height:1.45;padding-right:34px}
+.dcard .route{font-size:12.5px;color:var(--muted);margin-top:8px}
+.dcard .tags{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.dcard .tags i{font-style:normal;font-size:11px;background:#FFF6F9;border:1.5px dashed #FFD9E6;
+  color:#A98A97;padding:3px 9px;border-radius:8px}
+.dcard .go{position:absolute;right:16px;bottom:14px;font-size:12px;font-weight:700;color:var(--pink-deep)}
+.dcard.d1:before,.dcard.d2:before,.dcard.d3:before,.dcard.d4:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;border-radius:0 8px 8px 0}
+.dcard.d1:before{background:var(--pink)} .dcard.d2:before{background:var(--blue)}
+.dcard.d3:before{background:var(--mint)} .dcard.d4:before{background:var(--butter)}
+.dcard.d2 .dt{background:var(--blue-soft);color:#3F79C7}
+.dcard.d3 .dt{background:var(--mint-soft);color:#1E9C7E}
+.dcard.d4 .dt{background:var(--butter-soft);color:#B37C10}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.tile{border-radius:var(--r);padding:22px;border:2px solid #FFD9E6;background:linear-gradient(140deg,#FFF0F6,#FFE4ED);
+  box-shadow:var(--pop);transition:.2s;position:relative;overflow:hidden}
+.tile:hover{transform:translateY(-4px) rotate(.6deg)}
+.tile.b{background:linear-gradient(140deg,#EFF7FF,#DDEBFC);border-color:#C9E0FB}
+.tile h3{font-size:18px;color:var(--pink-deep);margin-bottom:4px}
+.tile.b h3{color:#3F79C7}
+.tile p{font-size:12.5px;color:#A2858F}
+.tile .arrow{position:absolute;right:16px;top:14px;font-size:20px}
+
+/* ---------- day view ---------- */
+.vhead{padding:26px 0 18px}
+.vhead .dayno{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;
+  padding:5px 13px;border-radius:999px;background:var(--pink-soft);color:var(--pink-deep)}
+.vhead h2{font-size:clamp(24px,3.8vw,38px);margin:12px 0 6px;line-height:1.3}
+.vhead p{color:var(--muted);font-size:13.5px;max-width:640px}
+.vgrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px;padding:6px 0 70px;align-items:start}
+.map-card{position:sticky;top:70px;background:#fff;border:2px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--pop)}
+.map-head{padding:13px 16px 4px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.map-head h3{font-size:15px}
+.map-head span{font-size:10px;letter-spacing:.14em;color:#C9B4BE}
+svg{display:block;width:100%;height:auto}
+.map-tools{display:flex;gap:6px;flex-wrap:wrap;padding:2px 14px 12px}
+.map-tools a{font-size:11px;padding:5px 11px;border-radius:999px;border:1.5px solid #FFD9E6;
+  color:#B77E93;background:#FFF7FA;transition:.16s;font-weight:500}
+.map-tools a:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
+.map-foot{padding:8px 16px 11px;display:flex;justify-content:space-between;gap:10px;
+  font-size:10.5px;color:#B6A2AC;border-top:1.5px dashed var(--line)}
+.block{margin-bottom:24px}
+.block-t{display:flex;align-items:baseline;gap:8px;margin:0 0 12px}
+.block-t h3{font-size:17px}
+.block-t span{font-size:10px;color:#C9B4BE;letter-spacing:.14em}
+
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;background:#fff;border:2px solid var(--line);
+  border-radius:var(--r);box-shadow:var(--pop);overflow:hidden}
+.tl li{display:grid;grid-template-columns:54px 1fr;gap:12px;padding:12px 16px;border-bottom:1.5px dashed var(--line);
+  transition:background .3s}
+.tl li:last-child{border-bottom:0}
+.tl .tm{font-size:12px;font-weight:700;color:var(--pink-deep);opacity:.95;padding-top:2px;font-variant-numeric:tabular-nums}
+.tl .ct b{font-size:14px;font-weight:700;display:block}
+.tl .ct span{font-size:12px;color:var(--muted);display:block;margin-top:1px}
+.tl .ct em{font-style:normal;font-size:11px;color:#A98A97;display:inline-block;margin-top:5px;
+  background:#FFF6F9;border:1.5px dashed #FFD9E6;padding:2px 8px;border-radius:8px}
+
+/* meals */
+.meal{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:16px 16px 6px;
+  box-shadow:var(--pop);margin-bottom:14px}
+.meal .mh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.meal .mh b{font-family:"ZCOOL KuaiLe",sans-serif;font-size:15px;font-weight:400}
+.meal .mh span{font-size:11.5px;color:#B6A2AC}
+.opt{padding:12px 0;border-top:1.5px dashed var(--line)}
+.opt .on{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.opt .on b{font-size:13.5px;font-weight:700}
+.opt .on em{font-style:normal;font-size:11.5px;color:#1E9C7E;white-space:nowrap;font-weight:600}
+.opt p{font-size:12px;color:#6E5B66;margin-top:3px}
+.opt .ad{font-size:11px;color:#B6A2AC;margin-top:3px}
+.links{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.links a{font-size:11px;padding:4px 11px;border-radius:999px;border:1.5px solid #FFD9E6;
+  color:#B77E93;background:#fff;transition:.16s;font-weight:500;box-shadow:0 2px 0 #FFF0F5}
+.links a:hover{background:var(--pink);color:#fff;border-color:var(--pink)}
+.links a.am{border-color:#C9E0FB;color:#4A85CE;box-shadow:0 2px 0 #EDF5FF}
+.links a.am:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+
+.note{font-size:12.5px;color:#8E7A85;background:#FFF7FA;border:1.5px dashed #FFD9E6;
+  border-radius:16px;padding:12px 14px}
+.alert{background:var(--butter-soft);border:2px solid #FFE2A6;border-radius:18px;padding:14px 16px;
+  font-size:12.5px;color:#8A6410}
+.alert b{color:#6B4B05}
+
+/* alt */
+.alt{background:#fff;border:2px solid #C9E0FB;border-radius:var(--r);padding:18px;box-shadow:var(--pop)}
+.alt h4{font-size:16px;color:#3F79C7;margin-bottom:4px}
+.alt .sub{font-size:12px;color:var(--muted);margin-bottom:12px}
+.alt ol{margin:0;padding-left:20px;font-size:12.5px;color:#6E5B66}
+.alt li{margin:7px 0}
+.alt li b{color:var(--ink)}
+
+/* nye */
+.step{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:18px;box-shadow:var(--pop);margin-bottom:16px}
+.step h3{display:flex;align-items:center;gap:8px;font-size:17px;margin-bottom:4px}
+.step h3 .n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
+  border-radius:50%;background:var(--pink);color:#fff;font-size:13px;font-family:"Baloo 2",sans-serif}
+.step .when{font-size:11.5px;color:#B6A2AC;margin-bottom:10px}
+.step p{font-size:12.8px;color:#6E5B66}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.tip{background:#FFF9FB;border:1.5px dashed #FFD9E6;border-radius:16px;padding:13px 15px}
+.tip .k{font-size:11px;font-weight:700;color:var(--pink-deep);letter-spacing:.06em}
+.tip b{display:block;font-size:13px;margin:3px 0 2px}
+.tip small{font-size:11.5px;color:#8E7A85;line-height:1.6;display:block}
+.soft{background:linear-gradient(140deg,#FFF4F8,#FFE9F1);border:2px solid #FFD9E6;border-radius:var(--r);
+  padding:18px;box-shadow:var(--pop)}
+.soft h4{font-size:15px;color:var(--pink-deep);margin-bottom:8px}
+.soft ul{margin:0;padding-left:18px;font-size:12.5px;color:#6E5B66}
+.soft li{margin:6px 0}
+.soft b{color:var(--ink)}
+
+/* checklist */
+.cl-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.who{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.who input{border:2px solid var(--line);border-radius:12px;padding:6px 10px;font-size:12.5px;
+  width:76px;background:#fff;color:var(--ink);font-family:inherit}
+.who input:focus{outline:none;border-color:var(--pink)}
+.tabs{display:flex;gap:4px;background:#FFF0F6;padding:5px;border-radius:999px;border:2px solid #FFE4ED}
+.tabs button{border:0;background:transparent;padding:8px 16px;border-radius:999px;font-size:13px;
+  color:#B77E93;cursor:pointer;transition:.16s;white-space:nowrap;font-weight:500;font-family:inherit}
+.tabs button.on{background:#fff;color:var(--pink-deep);font-weight:700;box-shadow:0 2px 0 #FFD9E6}
+.bar{height:12px;background:#FFF0F6;border:2px solid #FFE4ED;border-radius:99px;overflow:hidden;margin:16px 0 8px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#FFB3CC,#FF8FB1,#FFC94D);width:0;transition:width .35s}
+.barmeta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-bottom:14px;gap:10px;flex-wrap:wrap}
+.cl-list{list-style:none;margin:0;padding:0;background:#fff;border:2px solid var(--line);
+  border-radius:var(--r);overflow:hidden;box-shadow:var(--pop)}
+.cl-list li{display:flex;align-items:flex-start;gap:11px;padding:12px 14px;border-bottom:1.5px dashed var(--line)}
+.cl-list li:last-child{border-bottom:0}
+.cl-list .box{position:relative;flex:0 0 auto;margin-top:2px}
+.cl-list input[type=checkbox]{appearance:none;width:20px;height:20px;border:2px solid #FFC9DA;border-radius:7px;
+  background:#fff;cursor:pointer;transition:.16s;margin:0;display:block}
+.cl-list input[type=checkbox]:checked{background:linear-gradient(140deg,#FF9EBB,#FF7FA6);border-color:#FF7FA6}
+.cl-list input[type=checkbox]:checked:after{content:"✓";position:absolute;left:4px;top:-2px;color:#fff;
+  font-size:14px;font-weight:800}
+.cl-list .txt{flex:1;font-size:13.5px;cursor:pointer;transition:.16s}
+.cl-list li.done .txt{text-decoration:line-through;color:#C9B4BE}
+.cl-list .assign{font-size:10.5px;border:1.5px solid #FFD9E6;background:#FFF7FA;color:#B77E93;
+  border-radius:999px;padding:3px 10px;cursor:pointer;white-space:nowrap;flex:0 0 auto;font-family:inherit}
+.cl-list .assign.a{background:var(--blue-soft);border-color:#C9E0FB;color:#4A85CE}
+.cl-list .assign.b{background:var(--mint-soft);border-color:#B9EDE0;color:#1E9C7E}
+.cl-list .del{border:0;background:transparent;color:#E0C9D2;font-size:16px;cursor:pointer;padding:0 2px;flex:0 0 auto}
+.cl-list .del:hover{color:var(--pink-deep)}
+.cl-add{display:flex;gap:8px;margin-top:14px}
+.cl-add input{flex:1;border:2px solid var(--line);border-radius:14px;padding:11px 13px;font-size:13px;
+  font-family:inherit;background:#fff;min-width:0}
+.cl-add input:focus{outline:none;border-color:var(--pink)}
+.cl-add select{border:2px solid var(--line);border-radius:14px;padding:0 10px;font-size:12.5px;
+  background:#fff;font-family:inherit;color:var(--ink)}
+.cl-add button{border:2px solid var(--pink);background:var(--pink);color:#fff;border-radius:14px;
+  padding:0 20px;font-size:13px;cursor:pointer;font-weight:700;box-shadow:0 3px 0 #E45683;font-family:inherit}
+.cl-add button:active{transform:translateY(2px);box-shadow:none}
+.cl-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.cl-foot button{border:2px solid #FFD9E6;background:#fff;border-radius:999px;padding:9px 16px;
+  font-size:12.5px;color:#B77E93;cursor:pointer;transition:.16s;font-weight:600;box-shadow:0 3px 0 #FFF0F5;font-family:inherit}
+.cl-foot button:hover{transform:translateY(-1px)}
+.cl-foot button:active{transform:translateY(2px);box-shadow:none}
+.cl-foot button.pri{background:var(--mint);border-color:var(--mint);color:#fff;box-shadow:0 3px 0 #21A587}
+.hint{font-size:11.5px;color:var(--muted);margin-top:10px;line-height:1.7}
+
+footer{margin-top:20px;padding:30px 0 40px;border-top:2px dashed var(--line);font-size:11.5px;color:#B6A2AC}
+footer b{color:#8E7A85}
+footer .src{margin-top:10px;line-height:2;word-break:break-all;font-size:10.5px}
+footer .src a{color:#C993A6;text-decoration:underline;text-underline-offset:2px}
+.disc{margin-top:10px;font-size:10.5px;max-width:760px;line-height:1.8}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%);background:#4B3B46;color:#fff;
+  padding:11px 20px;border-radius:999px;font-size:13px;z-index:200;box-shadow:0 10px 30px rgba(75,59,70,.3);
+  opacity:0;transition:opacity .22s;max-width:88vw;text-align:center;border:2px solid #fff}
+
+@media (max-width:900px){
+  .days,.tiles,.tips{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr;gap:18px}
+  .map-card{position:relative;top:0}
+  .hero{padding:32px 0 20px}
+  .stk{font-size:26px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <span class="brand">耍起第一站 🎀</span>
+  <a href="#/home" class="tab">🏠 首页</a>
+  <a href="#/d1" class="tab">🎆 12.31</a>
+  <a href="#/d2" class="tab">🚢 1.1</a>
+  <a href="#/d3" class="tab">🌸 1.2</a>
+  <a href="#/d4" class="tab">🧸 1.3</a>
+  <a href="#/nye" class="tab">🧨 跨年</a>
+  <a href="#/list" class="tab">🎒 清单</a>
+</div></nav>
+
+<!-- ===== home ===== -->
+<section class="view on" id="v-home">
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <span class="stk s1">🎀</span><span class="stk s2">🐰</span>
+    <span class="stk s3">🍡</span><span class="stk s4">✈️</span>
+    <div class="wrap">
+      <span class="tape">🎀 2026 → 2027 · 厦门 ✕ 泉州</span>
+      <h1>
+        <span class="ln"><em>耍起</em> <span class="c1">第</span><span class="c2">一</span><span class="c1">站</span> 🧳</span>
+      </h1>
+      <div class="meta">
+        <span class="chip p"><i>🏨</i>汉庭·集美学村连住 3 晚</span>
+        <span class="chip b"><i>🚄</i>深圳北 ⇄ 厦门北</span>
+        <span class="chip m"><i>👯</i>两个人</span>
+        <span class="chip y"><i>🍜</i>每餐都有备份选项</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap homepad">
+    <div class="sec-t">🐾 挑一天看</div>
+    <div class="days" id="dayCards"></div>
+    <div class="tiles">
+      <a class="tile" href="#/nye">
+        <span class="arrow">↗</span>
+        <h3>🧨 跨年夜怎么走</h3>
+        <p>三个堵点的解法 + 指定下车点 + 在哪能放烟花</p>
+      </a>
+      <a class="tile b" href="#/list">
+        <span class="arrow">↗</span>
+        <h3>🎒 两个人的小清单</h3>
+        <p>行李 + 伴手礼，打勾、加项、分派给谁带</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== days ===== -->
+<section class="view" id="v-d1"><div class="wrap"><div id="body-d1"></div></div></section>
+<section class="view" id="v-d2"><div class="wrap"><div id="body-d2"></div></div></section>
+<section class="view" id="v-d3"><div class="wrap"><div id="body-d3"></div></div></section>
+<section class="view" id="v-d4"><div class="wrap"><div id="body-d4"></div></div></section>
+
+<!-- ===== nye ===== -->
+<section class="view" id="v-nye">
+  <div class="wrap">
+    <div class="vhead">
+      <div class="dayno">🎆 12.31 跨年夜</div>
+      <h2>三个堵点，三套解法</h2>
+      <p>当晚环东浪漫线涌进几万人，滨海西大道 21:00 后基本是停车场。按「从哪到哪」拆开给方案。</p>
+    </div>
+    <div class="vgrid">
+      <div>
+        <div class="step">
+          <h3><span class="n">1</span>厦门北 → 酒店</h3>
+          <div class="when">19:30 到站</div>
+          <p>出租通道排队 + 同集路缓行，18 分钟可能变 40 分钟。<b>直接下地铁，别打车。</b>1 号线 9 站到集美学村站，20 分钟、4 元；出站打车 5 分钟到集源路 28 号。</p>
+        </div>
+        <div class="step">
+          <h3><span class="n">2</span>酒店 → 彩虹沙滩</h3>
+          <div class="when">21:30 前出发</div>
+          <p>别让司机送到沙滩门口，最后两公里会堵死。<b>下车点定「后田 BRT 站」</b>，穿过艺术村的古厝巷子和彩虹天桥，10–15 分钟走到。备选：美峰 BRT 站、蔡林停车场。</p>
+          <div class="links" style="margin-top:10px">
+            <a class="am" target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=%E5%90%8E%E7%94%B0BRT%E7%AB%99&city=%E5%8E%A6%E9%97%A8">高德 · 后田站</a>
+            <a class="am" target="_blank" rel="noopener" href="https://uri.amap.com/search?keyword=%E5%BD%A9%E8%99%B9%E6%B2%99%E6%BB%A9&city=%E5%8E%A6%E9%97%A8">高德 · 彩虹沙滩</a>
+          </div>
+        </div>
+        <div class="step">
+          <h3><span class="n">3</span>00:20 返程</h3>
+          <div class="when">最难的一段</div>
+          <div class="tips">
+            <div class="tip"><div class="k">最稳</div><b>提前锁司机</b><small>31 号白天约好 00:30，后田站接，加价 50–100。</small></div>
+            <div class="tip"><div class="k">没约到</div><b>走出拥堵圈</b><small>往集美方向走 20–25 分钟上主路再叫车。</small></div>
+            <div class="tip"><div class="k">备选</div><b>共享单车</b><small>彩虹跑道往西柯骑 4–6km 出圈。</small></div>
+            <div class="tip"><div class="k">换个点</div><b>不去主沙滩</b><small>丙洲大桥南侧、潮汐公园，人少一半。</small></div>
+          </div>
+        </div>
+      </div>
+      <div style="position:sticky;top:78px">
+        <div class="soft">
+          <h4>🎇 想自己放烟花，先看这几条</h4>
+          <ul>
+            <li>彩虹沙滩就在允许名单里：<b>彩虹跑道东侧沙滩、1/2 号丁坝、潮汐公园阶梯广场</b>，在这一带放是合规的；仍以现场公告为准。</li>
+            <li><b>别带回岛内</b>：思明、湖里全年禁放。1/1 过海前把烟花留在房间。</li>
+            <li><b>上不了地铁和 BRT</b>，安检会拦，网约车也常拒载。买完直接打车去沙滩，或到沙滩附近摊点买。</li>
+            <li><b>安全</b>：离帐篷和干草远一点，备一瓶水；海风大时别放飞升类和带降落伞的。</li>
+          </ul>
+        </div>
+        <div class="alert" style="margin-top:16px">
+          <b>小提醒：</b>往年跨年方特在海上放烟花 + 无人机，站在沙滩上就能看，不用挤到最前排。
+        </div>
+      </div>
+    </div>
+    <div class="block" style="padding-bottom:80px;max-width:820px">
+      <div class="block-t"><h3>当晚时间轴</h3><span>TIMELINE</span></div>
+      <ul class="tl" id="nyeTl"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== list ===== -->
+<section class="view" id="v-list">
+  <div class="wrap">
+    <div class="vhead">
+      <div class="dayno">🎒 两个人的清单</div>
+      <h2 id="clTitle">带去的行李</h2>
+      <p id="clSub">打勾、加项、分派给谁带。要同步就「复制分享码」发给对方，对方「粘贴分享码」合并。</p>
+    </div>
+    <div style="padding:6px 0 70px;max-width:760px">
+      <div class="cl-head">
+        <div class="tabs" id="clTabs">
+          <button data-cat="pack" class="on">🧳 带去的行李</button>
+          <button data-cat="buy">🎁 带走的伴手礼</button>
+        </div>
+        <div class="who">
+          <span>我叫</span><input id="nameA" maxlength="6" placeholder="我">
+          <span>TA 叫</span><input id="nameB" maxlength="6" placeholder="TA">
+        </div>
+      </div>
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="barmeta"><span id="barText">0 / 0</span><span id="barWho"></span></div>
+      <ul class="cl-list" id="clList"></ul>
+      <div class="cl-add">
+        <input id="clInput" placeholder="加一项，例如：转换插头 / 姜母鸭料包">
+        <select id="clWho">
+          <option value="both">一起带</option>
+          <option value="a">我</option>
+          <option value="b">TA</option>
+        </select>
+        <button id="clAdd">加</button>
+      </div>
+      <div class="cl-foot">
+        <button class="pri" id="clShare">📮 复制分享码</button>
+        <button id="clPaste">📥 粘贴分享码</button>
+        <button id="clReset">清空勾选</button>
+        <button id="clClearCustom">删掉我加的项目</button>
+      </div>
+      <div id="pasteBox" style="display:none;margin-top:12px">
+        <div class="cl-add">
+          <input id="clCode" placeholder="把 TA 发来的分享码粘到这里">
+          <button id="clDoImport">导入</button>
+        </div>
+      </div>
+      <p class="hint">勾选和自加项存在这台设备；分享码只打包「名字 + 已勾选 + 自加项」，很短，微信里发一句就行。导入时勾选取并集。</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <b>耍起第一站 · 厦门泉州 4 天 3 夜</b>
+  <div class="disc">餐厅、价格、营业时间、班次与预约规则都会变，出发前以官方当日公示为准；烟花燃放遵守当地当年公告与现场指引。地图是示意图，不用于导航；定位用页面上的高德入口，点评链接跳到对应城市的关键词搜索。</div>
+  <div class="src">资料来源：
+    <a href="http://www.xmta.gov.cn/zc/gzdt/tayw/202512/t20251230_1132791.htm" target="_blank" rel="noopener">同安区政府·跨年活动</a> ·
+    <a href="https://xm.bendibao.com/jieri/202629/95207.shtm" target="_blank" rel="noopener">厦门本地宝·燃放区域</a> ·
+    <a href="https://m.thepaper.cn/newsDetail_forward_33373485" target="_blank" rel="noopener">澎湃·彩虹沙滩交通</a> ·
+    <a href="https://news.xmu.edu.cn/info/1025/516042.htm" target="_blank" rel="noopener">厦大·访客摇号</a> ·
+    <a href="https://m.xmferry.com/wx/gd/yk/28688.htm" target="_blank" rel="noopener">厦门轮渡·购票规则</a> ·
+    <a href="https://m.xm.bendibao.com/jingdian/gulangyu/traffic/" target="_blank" rel="noopener">鼓浪屿船票价格</a> ·
+    <a href="https://m.huazhu.com/Hotel/Detail/3610211" target="_blank" rel="noopener">汉庭集美学村店</a> ·
+    <a href="https://hebei.ifeng.com/c/8v7z4qG5QgS" target="_blank" rel="noopener">蟳埔簪花攻略</a> ·
+    <a href="https://post.m.smzdm.com/p/avvon0gm/" target="_blank" rel="noopener">幸福路一带实测</a> ·
+    <a href="https://qzlc.gov.cn/zjlc/lcfq/you/202303/t20230323_2861132.htm" target="_blank" rel="noopener">鲤城区·购物推荐</a>
+  </div>
+</div></footer>
+
+<script>
+/* ================= helpers ================= */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const DP={厦门:15,泉州:129};
+const dpLink=(n,c)=>'https://www.dianping.com/search/keyword/'+(DP[c]||15)+'/0_'+encodeURIComponent(n);
+const amLink=(n,c)=>'https://uri.amap.com/search?keyword='+encodeURIComponent(n)+'&city='+encodeURIComponent(c);
+const ACCENT={d1:'#FF7FA6',d2:'#6FA8F0',d3:'#2FC9A4',d4:'#F0A93C'};
+const INKACC={d1:'#E0507F',d2:'#3B7CD6',d3:'#0E9C7A',d4:'#C0780E'};
+const EMO={d1:'🎆',d2:'🚢',d3:'🌸',d4:'🧸'};
+
+/* ================= data ================= */
+const DAYS=[
+{
+ id:'d1', no:'DAY 01', date:'12.31', wd:'周四', city:'厦门',
+ title:'落地、放下行李，然后去看烟花',
+ sub:'这天只有两个任务：把行李放进酒店，准时出现在沙滩。所以晚饭要快，别安排坐下来慢慢吃的店。',
+ mapNote:'示意路线图 · 非实际比例',
+ stops:[
+  {n:1,t:'19:30',short:'厦门北',name:'厦门北站',sub:'高铁到达',px:.12,py:.14,leg:'',mode:'',amap:'厦门北站',city:'厦门'},
+  {n:2,t:'20:15',short:'汉庭',name:'汉庭·集美学村店',sub:'集源路 28 号 · 连住 3 晚',px:.36,py:.54,leg:'ride',mode:'地铁 20min + 打车 5min',amap:'汉庭酒店厦门集美学村店',city:'厦门'},
+  {n:3,t:'20:45',short:'石鼓路',name:'石鼓路 · 晚饭',sub:'集美学生街',px:.44,py:.66,leg:'walk',mode:'步行 3min',amap:'石鼓路',city:'厦门'},
+  {n:4,t:'21:45',short:'后田站',name:'后田 BRT 站',sub:'下车点 · 步行进场',px:.66,py:.44,leg:'ride',mode:'打车 11km / 约 25min',amap:'后田BRT站',city:'厦门'},
+  {n:5,t:'22:00',short:'彩虹沙滩',name:'彩虹沙滩',sub:'跨年烟花 · 环东浪漫线',px:.84,py:.32,leg:'walk',mode:'步行 12min',amap:'彩虹沙滩',city:'厦门'},
+  {n:6,t:'00:30',short:'返程点',name:'返程集合点',sub:'后田站 / 滨海西大道',px:.74,py:.58,leg:'walk',mode:'步行 15min + 预约车',amap:'后田BRT站',city:'厦门'}
+ ],
+ meals:[
+  {slot:'晚餐 · 20:45',where:'石鼓路一带',opts:[
+    {n:'进福小吃',p:'人均 15–20',d:'1996 年开到现在，沙茶面汤底用海虾猪骨熬。翻台快，赶时间首选。',a:'石鼓路 147 号'},
+    {n:'味友鸭肉面线',p:'人均 35–50',d:'整只土鸭慢熬的汤头，手工面线筋道，鸭肉烂而不柴。想吃得舒服点选这家，多留 20 分钟。',a:'集美学村店'},
+    {n:'联生老店',p:'人均 25',d:'1940 年的老字号，镬气十足的炒面。离石鼓路 1.2km，愿意多走几步就去。',a:'大社路 128 号'}
+  ]},
+  {slot:'夜宵 · 01:00',where:'散场回来',opts:[
+    {n:'石鼓路夜市',p:'人均 15–30',d:'到半夜还有摊：鸡蛋汉堡、玉米汁、芋泥麻薯车轮饼。越往巷子里面越便宜。',a:'石鼓路中段'},
+    {n:'酒店楼下便利店',p:'人均 10',d:'散场回来又冷又饿，泡面 + 热饮是最快方案，别硬撑。',a:'集源路沿线'}
+  ]}
+ ],
+ note:'晚饭别挑需要等位的店——22:00 前到不了沙滩，跨年就白来了。'
+},
+{
+ id:'d2', no:'DAY 02', date:'1.1', wd:'周五', city:'厦门',
+ title:'厦门岛内：上鼓浪屿，再回岛上看日落',
+ sub:'10:30 出门，主线是「渡轮上岛 → 回岛内 → 南普陀 → 环岛路日落 → 沙坡尾 → 幸福路吃晚饭」。船票是全天唯一的硬约束，买 11:30–12:00 那一班。',
+ mapNote:'起点集美学村站在图外 · 地铁 1 号线转 2 号线约 50 分钟',
+ stops:[
+  {n:1,t:'10:30',short:'集美站',name:'集美学村站',sub:'石鼓路打包早餐，地铁出发',offmap:true,mode:'',amap:'集美学村站',city:'厦门'},
+  {n:2,t:'11:20',short:'厦鼓码头',name:'邮轮中心厦鼓码头',sub:'取票 + 安检，留 30 分钟',px:.26,py:.30,leg:'ride',mode:'地铁 1→2 号线 / 约 50min',amap:'厦门轮渡邮轮中心厦鼓码头',city:'厦门'},
+  {n:3,t:'11:50',short:'三丘田',name:'三丘田码头 → 龙头路',sub:'上岛 · 岛上小吃当午饭',px:.16,py:.52,leg:'boat',mode:'轮渡 20min / 35 元往返',amap:'三丘田码头',city:'厦门'},
+  {n:4,t:'13:20',short:'日光岩',name:'日光岩 · 菽庄花园',sub:'50 元 + 30 元，岛上看全景',px:.10,py:.68,leg:'walk',mode:'步行 8min',amap:'日光岩',city:'厦门'},
+  {n:5,t:'15:10',short:'轮渡码头',name:'返程 · 轮渡码头',sub:'上岸就是中山路对面',px:.34,py:.44,leg:'boat',mode:'轮渡 20min',amap:'厦门轮渡码头',city:'厦门'},
+  {n:6,t:'15:55',short:'南普陀',name:'南普陀寺',sub:'免费 · 分时预约 16:00 场',px:.62,py:.46,leg:'ride',mode:'打车 2.5km / 10min',amap:'南普陀寺',city:'厦门'},
+  {n:7,t:'17:15',short:'白城',name:'白城沙滩 · 演武大桥',sub:'环岛路起点 · 日落 17:20',px:.70,py:.74,leg:'ride',mode:'打车 3km / 10min',amap:'白城沙滩',city:'厦门'},
+  {n:8,t:'18:05',short:'沙坡尾',name:'沙坡尾',sub:'避风坞夜色 + 艺术西区',px:.50,py:.56,leg:'ride',mode:'打车 3km / 10min',amap:'沙坡尾',city:'厦门'},
+  {n:9,t:'19:05',short:'幸福路',name:'幸福路 · 斗西路',sub:'晚餐 · 老巷扫街',px:.42,py:.20,leg:'ride',mode:'打车 2.5km / 10min',amap:'幸福路',city:'厦门'},
+  {n:10,t:'20:40',short:'返程',name:'镇海路站',sub:'地铁回集美',px:.62,py:.30,leg:'walk',mode:'步行 15min',amap:'镇海路站',city:'厦门'}
+ ],
+ meals:[
+  {slot:'午餐 · 12:10',where:'鼓浪屿 龙头路',opts:[
+    {n:'林氏鱼丸',p:'人均 30',d:'岛上老字号，鲨鱼丸汤 + 拌面，热汤下肚最舒服。位置在泉州路。',a:'鼓浪屿泉州路'},
+    {n:'沈家闽南肠粉',p:'人均 20',d:'龙头路排队最长的摊之一，肠粉滑、酱汁带甜，边走边吃刚好。',a:'鼓浪屿龙头路'},
+    {n:'康家龙头海蛎煎',p:'人均 25',d:'海蛎给得足，现摊现煎。岛上小吃普遍偏贵，两人拼着吃几样最划算。',a:'鼓浪屿龙头路'}
+  ]},
+  {slot:'晚餐 · 19:05',where:'幸福路 / 斗西路',opts:[
+    {n:'阿玲面线糊',p:'人均 15',d:'溪岸路 24 小时老店，凌晨都有本地人来。面线糊配油条、醋肉，是这一带的地道味。',a:'溪岸路'},
+    {n:'陶陶炒菜店',p:'人均 40',d:'明厨现炒的老字号家常菜，本地人下馆子的地方，两人点三菜刚好。',a:'幸福路一带'},
+    {n:'金宝油葱粿',p:'人均 12',d:'花鸟市场口的老摊，油葱粿、碗仔粿，几块钱一份，逛着吃。',a:'溪岸花鸟市场'},
+    {n:'苔木 tamus gelato',p:'人均 25',d:'饭后甜品，意式冰淇淋，抹茶和凤梨芭乐口碑最好。',a:'幸福路 110-102'}
+  ]}
+ ],
+ note:'岛上物价高、口味一般，午饭当「垫一口」就好，正经一顿留给晚上的幸福路。船票一定要提前买（官网 15 天、公众号 5 天），元旦当天现场多半只剩下午班次；买不到就直接走备选方案。',
+ alt:{
+   title:'备选方案：不上岛，岛内玩透',
+   sub:'船票没买到、或者不想在岛上耗 4 小时，就把这一天全留给岛内——路线更松，还能加厦大和八市。',
+   steps:[
+     '<b>10:30</b> 集美坐地铁 1 号线直达镇海路，约 45 分钟。',
+     '<b>11:30</b> 打车 2.5km 到南普陀，先上后山（16:00 关），寺院慢慢逛。',
+     '<b>13:00</b> 步行 5 分钟到厦大 / 演武大桥（需提前摇号，没中就只走观景平台）。',
+     '<b>14:00</b> 沙坡尾吃午饭，避风坞 + 艺术西区逛一小时。',
+     '<b>15:30</b> 环岛路：白城 → 胡里山炮台，租辆单车骑一段，17:00 回演武大桥等日落。',
+     '<b>18:00</b> 八市扫街，19:00 幸福路 / 斗西路吃正经一顿，20:30 中山路夜景后镇海路回集美。'
+   ],
+   warn:'这条线把鼓浪屿换成厦大 + 八市，走的路少一半，适合下雨或者人多的时候。厦大要提前 3 天摇号（12/29 0 点放号），南普陀要预约。'
+ }
+},
+{
+ id:'d3', no:'DAY 03', date:'1.2', wd:'周六', city:'泉州',
+ title:'泉州：先簪花，再进城',
+ sub:'簪花放上午——11 点前光线最柔、人也最少；下午西街人多，妆造排队会吃掉两小时。路线是「站 → 海边 → 古城 → 站」，一个顺时针小环。',
+ mapNote:'示意路线图 · 蟳埔距古城约 4.5km',
+ stops:[
+  {n:1,t:'09:30',short:'厦门北',name:'厦门北站',sub:'高铁出发',offmap:true,mode:'',amap:'厦门北站',city:'厦门'},
+  {n:2,t:'10:05',short:'泉州站',name:'泉州站',sub:'打车去海边',px:.16,py:.16,leg:'ride',mode:'打车 25–30min / 约 35 元',amap:'泉州站',city:'泉州'},
+  {n:3,t:'10:40',short:'蟳埔村',name:'蟳埔村 · 簪花',sub:'真花 · 需预约',px:.86,py:.84,leg:'ride',mode:'打车 25min',amap:'蟳埔村',city:'泉州'},
+  {n:4,t:'12:30',short:'姜母鸭',name:'回古城 · 午餐',sub:'西街一带',px:.52,py:.22,leg:'ride',mode:'打车 10km / 30min',amap:'西街',city:'泉州'},
+  {n:5,t:'14:30',short:'开元寺',name:'开元寺',sub:'免费 · 东西塔',px:.30,py:.38,leg:'walk',mode:'步行 3min',amap:'开元寺',city:'泉州',lp:'bottom'},
+  {n:6,t:'15:40',short:'西街',name:'西街',sub:'小吃一条街',px:.40,py:.44,leg:'walk',mode:'步行 2min',amap:'西街',city:'泉州'},
+  {n:7,t:'16:50',short:'钟楼',name:'钟楼 → 中山路',sub:'骑楼街区',px:.52,py:.40,leg:'walk',mode:'步行 4min',amap:'泉州钟楼',city:'泉州'},
+  {n:8,t:'17:20',short:'关岳庙',name:'清净寺 / 关岳庙',sub:'一条街两种信仰',px:.62,py:.56,leg:'walk',mode:'步行 5min',amap:'泉州关岳庙',city:'泉州'},
+  {n:9,t:'18:20',short:'水门巷',name:'水门巷 · 晚餐',sub:'面线糊 + 四果汤',px:.46,py:.64,leg:'walk',mode:'步行 8min',amap:'水门巷',city:'泉州'},
+  {n:10,t:'20:15',short:'返程',name:'泉州站',sub:'21:00 高铁返程',px:.13,py:.30,leg:'ride',mode:'打车 6km / 18min',amap:'泉州站',city:'泉州'}
+ ],
+ meals:[
+  {slot:'午餐 · 13:00',where:'西街一带',opts:[
+    {n:'斯丹姜母鸭',p:'人均 70',d:'干香型，老姜麻油焖到骨肉分离，两人一只刚好，加份面线拌汤汁。',a:'西街 581–583 号'},
+    {n:'侯阿婆肉粽',p:'人均 23',d:'非遗肉粽，灵魂是秘制花生酱 + 甜辣酱，配一碗肉燕汤。',a:'东街 59 号'},
+    {n:'升文老字号扁食店',p:'人均 15',d:'1941 年开的早餐标杆，皮薄馅嫩，配葱油炒面。',a:'西街裴巷'}
+  ]},
+  {slot:'晚餐 · 18:20',where:'水门巷 / 天后路',opts:[
+    {n:'水门国仔面线糊',p:'人均 15',d:'海鲜汤底熬的糊，糊而不烂，加油条。加醋肉、大肠、卤蛋。',a:'水门巷'},
+    {n:'好成财牛排',p:'人均 40',d:'泉州人的牛排是炖的，配咖喱饭，和西餐完全两回事。',a:'鲤城老城'},
+    {n:'王永莉沙茶火锅',p:'人均 80',d:'沙茶锅底每日现炒，18:00 之后要等位。想坐下来慢慢吃选这家。',a:'西街 593 号'}
+  ]}
+ ],
+ note:'西街小吃穿插：亚佛润饼皮（西街 215 号，现烙薄皮）、吴氏手工麻糍、庄阿姨芋头饼（3.5 元/个）、秉正堂四果汤（天后路，点冰沙款）。'
+}
+,
+{
+ id:'d4', no:'DAY 04', date:'1.3', wd:'周日', city:'厦门',
+ title:'集美学村：把最后半天留在家门口',
+ sub:'10:30 才出门，学村核心区步行 4km 就逛完，时间刚好卡到 19:30 的车。行李 11:00 退房时寄在前台，16:45 回来取。',
+ mapNote:'末段到厦门北站在图外 · 打车 18 分钟',
+ stops:[
+  {n:1,t:'10:30',short:'酒店',name:'酒店 · 早餐 + 退房',sub:'11:00 前退房，行李寄存前台',px:.18,py:.12,leg:'',mode:'',amap:'汉庭酒店厦门集美学村店',city:'厦门'},
+  {n:2,t:'11:15',short:'龙舟池',name:'龙舟池',sub:'嘉庚建筑群',px:.26,py:.26,leg:'walk',mode:'步行 8min',amap:'龙舟池',city:'厦门'},
+  {n:3,t:'11:55',short:'故居',name:'陈嘉庚故居 · 归来堂',sub:'免费 / 象征性门票',px:.32,py:.40,leg:'walk',mode:'步行 6min',amap:'陈嘉庚故居',city:'厦门'},
+  {n:4,t:'12:35',short:'鳌园',name:'鳌园 · 嘉庚公园',sub:'海堤尽头的石雕园',px:.28,py:.64,leg:'walk',mode:'步行 10min',amap:'鳌园',city:'厦门'},
+  {n:5,t:'13:20',short:'大社',name:'集美大社 · 午餐',sub:'老厝、青石板、戏台',px:.46,py:.50,leg:'walk',mode:'步行 12min',amap:'集美大社',city:'厦门'},
+  {n:6,t:'14:50',short:'园博苑',name:'十里长堤 / 园博苑',sub:'机动半天 · 可去可不去',px:.84,py:.48,leg:'ride',mode:'打车 3km',amap:'厦门园博苑',city:'厦门'},
+  {n:7,t:'16:45',short:'味友',name:'取行李 · 早晚餐',sub:'先回酒店拿箱子，再吃味友',px:.52,py:.22,leg:'ride',mode:'打车 5min 回酒店',amap:'味友鸭肉面线集美店',city:'厦门'},
+  {n:8,t:'18:15',short:'北站',name:'厦门北站',sub:'19:30 高铁回深圳北',offmap:true,mode:'打车 18min / 地铁 20min',amap:'厦门北站',city:'厦门'}
+ ],
+ meals:[
+  {slot:'午餐 · 13:25',where:'集美大社',opts:[
+    {n:'联生老店',p:'人均 25',d:'1940 年开到现在，大社路最老的字号，没有固定菜单，看柜台点什么。招牌联生炒面。',a:'大社路 128 号'},
+    {n:'进福小吃',p:'人均 18',d:'石鼓路上的「卷王」，沙茶面 + 海蛎煎 + 肉粽一次吃遍。全天都开，最稳的备选。',a:'石鼓路 147 号'},
+    {n:'大社小黑咖啡',p:'人均 35',d:'逛累了坐下歇脚，旁边就是打卡点位。轻食为主。',a:'集美大社'}
+  ]},
+  {slot:'早晚餐 · 17:00',where:'集美',opts:[
+    {n:'味友鸭肉面线',p:'人均 45',d:'鸭肉面线 + 炸海蛎豆腐，吃完 18:15 出发刚好。',a:'集美学村店'},
+    {n:'集美万达餐饮层',p:'人均 50–80',d:'不想再走就进商场，选择多、出餐快，离酒店 400 米。',a:'集美万达'},
+    {n:'石鼓路夜市',p:'人均 25',d:'17:00 摊子刚出，边走边吃，上车不饿。',a:'石鼓路'}
+  ]}
+ ],
+ note:'老店多在小半天营业，13:30 之后去联生可能收档——不确定就直接进福小吃。如果逛累了，14:50 的园博苑砍掉，回酒店大堂歇到 17:00 也完全来得及。'
+}
+];
+
+/* ================= map ================= */
+const NS='http://www.w3.org/2000/svg';
+const W=560,H=470,PADX=74,PADY=56;
+function el(tag,attrs,parent){
+  const n=document.createElementNS(NS,tag);
+  for(const k in attrs) n.setAttribute(k,attrs[k]);
+  if(parent) parent.appendChild(n);
+  return n;
+}
+const PX=v=>PADX+v*(W-PADX*2);
+const PY=v=>PADY+v*(H-PADY*2);
+function textWidth(str,size){
+  let w=0;
+  for(const ch of str){
+    if(/[\u4e00-\u9fa5\u3000-\u303f]/.test(ch)) w+=size;
+    else if(/[A-Z0-9]/.test(ch)) w+=size*0.62;
+    else w+=size*0.42;
+  }
+  return w;
+}
+const overlaps=(a,b)=>a.x0<b.x1&&a.x1>b.x0&&a.y0<b.y1&&a.y1>b.y0;
+function drawLabel(svg,x,y,anchor,text,size){
+  const w=textWidth(text,size);
+  const x0=anchor==='start'?x:(anchor==='end'?x-w:x-w/2);
+  el('rect',{x:x0-5,y:y-size-1,width:w+10,height:size+8,rx:9,
+    fill:'#fff',stroke:'#F6E1EA','stroke-width':'1.2'},svg);
+  const t=el('text',{x,y,fill:'#6E5B66','font-size':size,'font-weight':'600',
+    'font-family':'"Noto Sans SC","PingFang SC",sans-serif'},svg);
+  t.setAttribute('text-anchor',anchor);
+  t.textContent=text;
+}
+
+function drawMap(day,host){
+  const A=ACCENT[day.id]||'#FF8FB1';
+  const svg=el('svg',{viewBox:'0 0 '+W+' '+H},host);
+  const defs=el('defs',{},svg);
+
+  const g=el('g',{opacity:'.9'},svg);
+  for(let i=0;i<=13;i++){
+    el('line',{x1:0,y1:i*H/13,x2:W,y2:i*H/13,stroke:'#FBEFF4','stroke-width':'1'},g);
+    el('line',{x1:i*W/13,y1:0,x2:i*W/13,y2:H,stroke:'#FBEFF4','stroke-width':'1'},g);
+  }
+  const rg=el('radialGradient',{id:'g1-'+day.id},defs);
+  el('stop',{offset:'0%','stop-color':'#FFE3EC','stop-opacity':'.85'},rg);
+  el('stop',{offset:'100%','stop-color':'#FFE3EC','stop-opacity':'0'},rg);
+  el('ellipse',{cx:W*.24,cy:H*.78,rx:W*.44,ry:H*.32,fill:'url(#g1-'+day.id+')'},svg);
+  const rg2=el('radialGradient',{id:'g2-'+day.id},defs);
+  el('stop',{offset:'0%','stop-color':'#DEF7EE','stop-opacity':'.8'},rg2);
+  el('stop',{offset:'100%','stop-color':'#DEF7EE','stop-opacity':'0'},rg2);
+  el('ellipse',{cx:W*.84,cy:H*.2,rx:W*.36,ry:H*.28,fill:'url(#g2-'+day.id+')'},svg);
+
+  const vis=day.stops.filter(s=>!s.offmap);
+  const xs=vis.map(s=>s.px), ys=vis.map(s=>s.py);
+  const minx=Math.min.apply(null,xs), maxx=Math.max.apply(null,xs);
+  const miny=Math.min.apply(null,ys), maxy=Math.max.apply(null,ys);
+  const sx=Math.max(maxx-minx,1e-6), sy=Math.max(maxy-miny,1e-6);
+  const k=Math.min(.9/sx,.88/sy);
+  const mx=(minx+maxx)/2, my=(miny+maxy)/2;
+  const fx=v=>.5+(v-mx)*k, fy=v=>.5+(v-my)*k;
+  const marks=vis.map(s=>({s,p:[PX(fx(s.px)),PY(fy(s.py))]}));
+
+  const legGeos=[];
+  for(let i=1;i<marks.length;i++){
+    const a=marks[i-1].p, b=marks[i].p;
+    const ride=marks[i].s.leg==='ride', boat=marks[i].s.leg==='boat';
+    const col=boat?'#3FC6C0':(ride?'#A79BD8':A);
+    const len=Math.hypot(b[0]-a[0],b[1]-a[1]);
+    let dseg='L'+b[0]+' '+b[1], pts=[a,b];
+    if(len>210){
+      const straight=[];
+      for(let t=0;t<=1.001;t+=.08) straight.push([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]);
+      const sHits=straight.reduce((acc,q)=>acc+marks.filter(m=>m.p!==a&&m.p!==b&&Math.hypot(q[0]-m.p[0],q[1]-m.p[1])<32).length,0);
+      let best=null;
+      [1,-1].forEach(sgn=>{
+        const c=[(a[0]+b[0])/2+(-(b[1]-a[1])/len)*sgn*len*.18,
+                 (a[1]+b[1])/2+((b[0]-a[0])/len)*sgn*len*.18];
+        const sp=[]; let h=0;
+        for(let t=0;t<=1.001;t+=.06){
+          const k1=1-t;
+          const qx=k1*k1*a[0]+2*k1*t*c[0]+t*t*b[0];
+          const qy=k1*k1*a[1]+2*k1*t*c[1]+t*t*b[1];
+          sp.push([qx,qy]);
+          h+=marks.filter(m=>m.p!==a&&m.p!==b&&Math.hypot(qx-m.p[0],qy-m.p[1])<32).length;
+        }
+        if(!best||h<best.h) best={c,h,sp};
+      });
+      if(best&&best.h<sHits){ dseg='Q'+best.c[0]+' '+best.c[1]+' '+b[0]+' '+b[1]; pts=best.sp; }
+    }
+    el('path',{d:'M'+a[0]+' '+a[1]+' '+dseg,fill:'none',stroke:col,
+      'stroke-width':boat?'2.6':(ride?'2.6':'4'),'stroke-linecap':'round',
+      'stroke-dasharray':boat?'2.2 5':(ride?'7 7':''),opacity:boat?'.95':'.9'},svg);
+    legGeos.push({dseg,pts});
+  }
+  if(marks.length>1){
+    const d='M'+marks[0].p[0]+' '+marks[0].p[1]+legGeos.map(g=>' '+g.dseg).join('');
+    const dot=el('circle',{r:'3.6',fill:A,stroke:'#fff','stroke-width':'1.4'},svg);
+    try{
+      const an=document.createElementNS(NS,'animateMotion');
+      an.setAttribute('dur','11s');an.setAttribute('repeatCount','indefinite');an.setAttribute('path',d);
+      dot.appendChild(an);
+    }catch(e){dot.setAttribute('cx',marks[0].p[0]);dot.setAttribute('cy',marks[0].p[1]);}
+  }
+
+  marks.forEach(m=>{m.d=m.p.slice();});
+  const clusters=[];
+  marks.forEach(m=>{
+    let hit=null;
+    for(const gr of clusters){ if(gr.some(o=>Math.hypot(o.p[0]-m.p[0],o.p[1]-m.p[1])<38)){hit=gr;break;} }
+    if(hit) hit.push(m); else clusters.push([m]);
+  });
+  clusters.forEach(gr=>{
+    if(gr.length<2) return;
+    gr.sort((a,b2)=>a.s.n-b2.s.n);
+    const cx=gr.reduce((a,m)=>a+m.p[0],0)/gr.length;
+    const cy=gr.reduce((a,m)=>a+m.p[1],0)/gr.length;
+    const r=18+4*gr.length;
+    gr.forEach((m,i)=>{
+      const ang=-Math.PI/2+i*(2*Math.PI/gr.length);
+      m.d=[cx+r*Math.cos(ang),cy+r*Math.sin(ang)];
+    });
+  });
+
+  marks.forEach(m=>{
+    const x=m.d[0],y=m.d[1],px=m.p[0],py=m.p[1];
+    if(Math.hypot(x-px,y-py)>2)
+      el('line',{x1:px,y1:py,x2:x,y2:y,stroke:A,'stroke-width':'1.2',opacity:'.45'},svg);
+    const g2=el('g',{class:'mk',style:'cursor:pointer'},svg);
+    el('circle',{cx:x,cy:y,r:'13',fill:'#fff',stroke:A,'stroke-width':'2.6'},g2);
+    const t=el('text',{x:x,y:y+3.6,'text-anchor':'middle',fill:A,'font-size':'9.6',
+      'font-family':'"Baloo 2",sans-serif','font-weight':'800'},g2);
+    t.textContent=m.s.n;
+    g2.addEventListener('click',()=>{
+      const li=document.getElementById(day.id+'-s'+m.s.n);
+      if(li){
+        li.scrollIntoView({behavior:'smooth',block:'center'});
+        li.style.background='#FFF3F8';
+        setTimeout(()=>{li.style.background='';},1400);
+      }
+    });
+  });
+
+  const routePts=[];
+  legGeos.forEach(g=>g.pts.forEach(q=>routePts.push(q)));
+  const FS=10, taken=[];
+  marks.forEach(m=>taken.push({x0:m.d[0]-13,x1:m.d[0]+13,y0:m.d[1]-13,y1:m.d[1]+13}));
+  marks.slice().sort((a,b2)=>a.s.n-b2.s.n).forEach(m=>{
+    const x=m.d[0],y=m.d[1],txt=m.s.short||m.s.name;
+    const w=textWidth(txt,FS)+2;
+    const LP={left:{dx:-17,dy:3.5,anchor:'end'},right:{dx:17,dy:3.5,anchor:'start'},
+      top:{dx:0,dy:-18,anchor:'middle'},bottom:{dx:0,dy:20,anchor:'middle'}};
+    const cands=m.s.lp?[LP[m.s.lp]]:[
+      {dx:17,dy:3.5,anchor:'start'},{dx:-17,dy:3.5,anchor:'end'},
+      {dx:0,dy:-18,anchor:'middle'},{dx:0,dy:20,anchor:'middle'},
+      {dx:15,dy:-13,anchor:'start'},{dx:-15,dy:-13,anchor:'end'}
+    ];
+    let best=null,bestScore=1e9;
+    cands.forEach((c,i)=>{
+      const cx=x+c.dx, cy=y+c.dy;
+      const box=c.anchor==='start'?{x0:cx,x1:cx+w,y0:cy-FS,y1:cy+4}
+              :c.anchor==='end'?{x0:cx-w,x1:cx,y0:cy-FS,y1:cy+4}
+              :{x0:cx-w/2,x1:cx+w/2,y0:cy-FS,y1:cy+4};
+      let score=i*.5;
+      if(box.x0<4||box.x1>W-4||box.y0<8||box.y1>H-26) score+=50;
+      score+=taken.filter(t=>overlaps(box,t)).length*10;
+      score+=routePts.filter(q=>q[0]>box.x0-2&&q[0]<box.x1+2&&q[1]>box.y0-2&&q[1]<box.y1+2).length*2.2;
+      if(score<bestScore){bestScore=score;best={box,cx,cy,anchor:c.anchor};}
+    });
+    taken.push(best.box);
+    el('line',{x1:x+Math.sign(best.cx-x)*12,y1:y+Math.sign(best.cy-y)*10,
+      x2:best.cx-Math.sign(best.cx-x)*5,y2:best.cy-3,
+      stroke:A,'stroke-width':'.9',opacity:'.5'},svg);
+    drawLabel(svg,best.cx,best.cy,best.anchor,txt,FS);
+  });
+
+  el('text',{x:W-26,y:24,fill:'#D9C3CD','font-size':'11','text-anchor':'middle',
+    'font-family':'"Baloo 2",sans-serif','font-weight':'800'},svg).textContent='N';
+  el('path',{d:'M'+(W-26)+' 30 L'+(W-30)+' 43 L'+(W-26)+' 40 L'+(W-22)+' 43 Z',fill:'#E6CFD8'},svg);
+
+  const ly=H-16;
+  el('line',{x1:PADX,y1:ly,x2:PADX+24,y2:ly,stroke:A,'stroke-width':'4','stroke-linecap':'round'},svg);
+  el('text',{x:PADX+30,y:ly+3.6,fill:'#B6A2AC','font-size':'9'},svg).textContent='步行';
+  el('line',{x1:PADX+62,y1:ly,x2:PADX+86,y2:ly,stroke:'#8DB8F2','stroke-width':'2.6','stroke-dasharray':'7 7'},svg);
+  el('text',{x:PADX+92,y:ly+3.6,fill:'#B6A2AC','font-size':'9'},svg).textContent='打车';
+  el('line',{x1:PADX+130,y1:ly,x2:PADX+154,y2:ly,stroke:'#3FC6C0','stroke-width':'2.6','stroke-dasharray':'2.2 5'},svg);
+  el('text',{x:PADX+160,y:ly+3.6,fill:'#B6A2AC','font-size':'9'},svg).textContent='轮渡';
+  el('text',{x:W-PADX,y:ly+3.6,'text-anchor':'end',fill:'#E0CBD4','font-size':'8','letter-spacing':'.12em'},svg).textContent='SCHEMATIC';
+}
+
+/* ================= render day ================= */
+function renderDay(day){
+  const A=ACCENT[day.id]||'#FF8FB1';
+  const host=document.getElementById('body-'+day.id);
+  const mealHtml=day.meals.map(m=>'<div class="meal">'
+    +'<div class="mh"><b>'+esc(m.slot)+'</b><span>'+esc(m.where)+'</span></div>'
+    +m.opts.map(o=>'<div class="opt">'
+      +'<div class="on"><b>'+esc(o.n)+'</b><em>'+esc(o.p)+'</em></div>'
+      +'<p>'+esc(o.d)+'</p>'
+      +'<div class="ad">'+esc(o.a)+'</div>'
+      +'<div class="links">'
+        +'<a class="am" target="_blank" rel="noopener" href="'+amLink(o.n,day.city)+'">📍 高德</a>'
+        +'<a target="_blank" rel="noopener" href="'+dpLink(o.n,day.city)+'">🍴 大众点评</a>'
+      +'</div></div>').join('')
+    +'</div>').join('');
+
+  const altHtml=day.alt?('<div class="block">'
+    +'<div class="block-t"><h3>备选方案</h3><span>PLAN B</span></div>'
+    +'<div class="alt">'
+      +'<h4>'+esc(day.alt.title)+'</h4>'
+      +'<div class="sub">'+esc(day.alt.sub)+'</div>'
+      +'<ol>'+day.alt.steps.map(s=>'<li>'+s+'</li>').join('')+'</ol>'
+      +'<div class="alert" style="margin-top:14px">'+esc(day.alt.warn)+'</div>'
+      +'<div class="links" style="margin-top:12px">'
+        +'<a class="am" target="_blank" rel="noopener" href="'+amLink('厦门轮渡邮轮中心厦鼓码头','厦门')+'">📍 邮轮中心码头</a>'
+      +'</div>'
+    +'</div></div>'):'';
+
+  host.innerHTML='<div class="vhead">'
+    +'<div class="dayno" style="background:'+A+'24;color:'+(INKACC[day.id]||'#E0507F')+'">'+EMO[day.id]+' '+day.no+' · '+esc(day.date)+' '+esc(day.wd)+'</div>'
+    +'<h2>'+esc(day.title)+'</h2><p>'+esc(day.sub)+'</p></div>'
+    +'<div class="vgrid">'
+      +'<div class="map-card">'
+        +'<div class="map-head"><h3>'+esc(day.date)+' 路线图</h3><span>SCHEMATIC</span></div>'
+        +'<div id="map-'+day.id+'"></div>'
+        +'<div class="map-tools">'+day.stops.filter(s=>!s.offmap).slice(0,3).map(s=>
+          '<a target="_blank" rel="noopener" href="'+amLink(s.amap,s.city)+'">📍 '+esc(s.short)+'</a>').join('')+'</div>'
+        +'<div class="map-foot"><span>'+esc(day.mapNote||'示意地图 · 非实际比例')+'</span>'
+          +'<span>北 ↑ · '+day.stops.length+' 个节点</span></div>'
+      +'</div>'
+      +'<div>'
+        +'<div class="block"><div class="block-t"><h3>时间线</h3><span>TIMELINE</span></div>'
+          +'<ul class="tl">'+day.stops.map(s=>'<li id="'+day.id+'-s'+s.n+'">'
+            +'<div class="tm" style="color:'+(INKACC[day.id]||'#E0507F')+'">'+esc(s.t)+'</div>'
+            +'<div class="ct"><b>'+s.n+'. '+esc(s.name)+'</b><span>'+esc(s.sub)+'</span>'
+            +(s.mode?'<em>'+esc(s.mode)+'</em>':'')+'</div></li>').join('')+'</ul></div>'
+        +'<div class="block"><div class="block-t"><h3>吃 · 每餐几个选择</h3><span>EAT</span></div>'
+          +mealHtml
+          +(day.note?'<p class="note">'+esc(day.note)+'</p>':'')+'</div>'
+        +altHtml
+      +'</div>'
+    +'</div>';
+
+  drawMap(day,document.getElementById('map-'+day.id));
+}
+
+/* ================= home ================= */
+function renderHome(){
+  document.getElementById('dayCards').innerHTML=DAYS.map(d=>
+    '<a class="dcard '+d.id+'" href="#/'+d.id+'">'
+    +'<span class="emo">'+EMO[d.id]+'</span>'
+    +'<div class="dt">'+esc(d.date)+' · '+esc(d.wd)+'</div>'
+    +'<h3>'+esc(d.title)+'</h3>'
+    +'<div class="route">'+d.stops.filter(s=>!s.offmap).slice(0,4).map(s=>esc(s.short)).join(' · ')
+      +(d.stops.filter(s=>!s.offmap).length>4?' · …':'')+'</div>'
+    +'<div class="tags"><i>'+d.stops.length+' 站</i>'
+      +'<i>'+d.meals.reduce((a,m)=>a+m.opts.length,0)+' 个吃饭选择</i>'
+      +(d.alt?'<i>有 Plan B</i>':'')+'</div>'
+    +'<span class="go">去看看 →</span></a>').join('');
+
+  document.getElementById('nyeTl').innerHTML=[
+    ['19:30','厦门北站','下地铁，不去打车队列'],
+    ['20:15','酒店 check-in','换厚衣服，问前台有没有熟司机'],
+    ['20:45','石鼓路吃晚饭','十五分钟解决，别坐下慢慢吃'],
+    ['21:30','出发','打车 11km，后田站下车'],
+    ['22:00','到沙滩占位','逛后田艺术村，买/放烟花'],
+    ['00:00','跨年烟花','方特海上烟花 + 无人机，沙滩上就能看'],
+    ['00:30','后田站上车','步行 15 分钟到集合点']
+  ].map(r=>'<li><div class="tm">'+r[0]+'</div><div class="ct"><b>'+r[1]+'</b><span>'+r[2]+'</span></div></li>').join('');
+}
+
+/* ================= router ================= */
+function currentView(){
+  return (location.hash.replace(/^#\/?/,'').split('?')[0])||'home';
+}
+function show(){
+  const v=currentView();
+  const id=['home','d1','d2','d3','d4','nye','list'].indexOf(v)>=0?v:'home';
+  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+id));
+  $$('nav a.tab').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+id));
+  window.scrollTo(0,0);
+  if(id==='list') renderList();
+}
+window.addEventListener('hashchange',()=>{
+  show();
+  if(currentView()==='list') tryImport();
+});
+
+/* ================= checklist ================= */
+const DEFAULT_ITEMS=[
+  {cat:'pack',text:'身份证（两人都要带原件）',who:'both'},
+  {cat:'pack',text:'防风外套 / 冲锋衣（海边夜里 10℃ 上下）',who:'both'},
+  {cat:'pack',text:'围巾 + 帽子（看烟花要站两小时）',who:'both'},
+  {cat:'pack',text:'最舒服的步行鞋（1/1 约 9km、1/2 约 6km）',who:'both'},
+  {cat:'pack',text:'充电宝 + 数据线',who:'a'},
+  {cat:'pack',text:'暖手宝（低温掉电快）',who:'b'},
+  {cat:'pack',text:'打火机 / 长柄点火器（沙滩买烟花不一定给火）',who:'a'},
+  {cat:'pack',text:'湿巾 + 几个垃圾袋（放完烟花带走垃圾）',who:'b'},
+  {cat:'pack',text:'折叠伞（1 月多小雨，海边风大）',who:'both'},
+  {cat:'pack',text:'常备药：晕车药、肠胃药、创可贴',who:'b'},
+  {cat:'pack',text:'现金 200 元（蟳埔村里有些小店只收现金）',who:'a'},
+  {cat:'pack',text:'洗漱包 / 防晒 / 润唇膏',who:'both'},
+  {cat:'pack',text:'防晒帽 + 墨镜（1/1 全天在海上和海边）',who:'both'},
+
+  {cat:'buy',text:'源和堂蜜饯（化核话梅 / 九制陈皮）',who:'a'},
+  {cat:'buy',text:'郭记涂门贡糖（百源路 23 号）',who:'b'},
+  {cat:'buy',text:'孟氏古早味 蒜蓉枝 / 寸枣（西街 349 号）',who:'b'},
+  {cat:'buy',text:'乐城之礼 花砖冰箱贴 / 文创（西街 333 号）',who:'a'},
+  {cat:'buy',text:'德化白瓷小件（薄胎杯 / 香插）',who:'a'},
+  {cat:'buy',text:'泉州绒花（不凋的非遗花，和簪花呼应）',who:'b'},
+  {cat:'buy',text:'安溪铁观音（认品牌店：八马 / 华祥苑）',who:'a'},
+  {cat:'buy',text:'南普陀素饼（1/1 下午寺内直接买）',who:'b'},
+  {cat:'buy',text:'阿吉仔马蹄酥 / 馅饼（大元路 37 号老店）',who:'b'},
+  {cat:'buy',text:'鼓浪屿馅饼（铁盒装，送长辈）',who:'a'},
+  {cat:'buy',text:'八市海味干货（虾米 / 干贝，可真空）',who:'a'},
+  {cat:'buy',text:'陈有香沙茶酱（回家复刻沙茶面）',who:'b'}
+];
+
+const KEY='xmqz-checklist-v3';
+let S={cat:'pack',nameA:'我',nameB:'TA',items:[]};
+
+function load(){
+  try{
+    const raw=localStorage.getItem(KEY)||localStorage.getItem('xmqz-checklist-v2');
+    if(raw){const o=JSON.parse(raw);if(o&&o.items)S=Object.assign(S,o);}
+  }catch(e){}
+  if(!S.items||!S.items.length)
+    S.items=DEFAULT_ITEMS.map((it,i)=>({id:'d'+i,cat:it.cat,text:it.text,who:it.who,done:false,fixed:true}));
+  S.nameA=S.nameA||'我'; S.nameB=S.nameB||'TA';
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function whoLabel(w){return w==='a'?(S.nameA||'我'):(w==='b'?(S.nameB||'TA'):'一起');}
+function renderList(){
+  const items=S.items.filter(i=>i.cat===S.cat);
+  const na=document.getElementById('nameA'), nb=document.getElementById('nameB');
+  if(na&&document.activeElement!==na) na.value=S.nameA;
+  if(nb&&document.activeElement!==nb) nb.value=S.nameB;
+  $$('#clTabs button').forEach(b=>b.classList.toggle('on',b.dataset.cat===S.cat));
+  const t=document.getElementById('clTitle'), sb=document.getElementById('clSub');
+  if(t) t.textContent = S.cat==='pack' ? '带去的行李' : '带走的伴手礼';
+  if(sb) sb.textContent = S.cat==='pack'
+    ? '打勾、加项、分派给谁带。要同步就「复制分享码」发给对方，对方「粘贴分享码」合并。'
+    : '回程买什么、买给谁。加项写店名或品类都行，勾掉就不占箱子。';
+
+  const list=document.getElementById('clList');
+  list.innerHTML=items.map(i=>
+    '<li class="'+(i.done?'done':'')+'" data-id="'+i.id+'">'
+    +'<span class="box"><input type="checkbox" '+(i.done?'checked':'')+' data-act="toggle"></span>'
+    +'<span class="txt">'+esc(i.text)+'</span>'
+    +'<button class="assign '+(i.who==='a'?'a':i.who==='b'?'b':'')+'" data-act="who">'+esc(whoLabel(i.who))+'</button>'
+    +(i.fixed?'':'<button class="del" data-act="del" title="删除">×</button>')
+    +'</li>').join('')||'<li style="color:#B6A2AC;font-size:13px">还没有项目，下面加一条</li>';
+
+  const done=items.filter(i=>i.done).length;
+  document.getElementById('barFill').style.width=(items.length?done/items.length*100:0)+'%';
+  document.getElementById('barText').textContent=done+' / '+items.length+' 已打勾';
+  const ca=items.filter(i=>i.who==='a'&&!i.done).length;
+  const cb=items.filter(i=>i.who==='b'&&!i.done).length;
+  document.getElementById('barWho').textContent=(S.nameA||'我')+' 还差 '+ca+' 件 · '+(S.nameB||'TA')+' 还差 '+cb+' 件';
+
+  list.onclick=e=>{
+    const li=e.target.closest('li[data-id]'); if(!li) return;
+    const it=S.items.find(x=>x.id===li.dataset.id); if(!it) return;
+    const act=e.target.dataset.act||(e.target.classList.contains('txt')?'toggle':'');
+    if(act==='toggle'){it.done=!it.done;save();renderList();}
+    else if(act==='who'){it.who=it.who==='both'?'a':(it.who==='a'?'b':'both');save();renderList();}
+    else if(act==='del'){S.items=S.items.filter(x=>x.id!==it.id);save();renderList();}
+  };
+}
+function bindList(){
+  $$('#clTabs button').forEach(b=>b.onclick=()=>{S.cat=b.dataset.cat;renderList();});
+  document.getElementById('clAdd').onclick=()=>{
+    const inp=document.getElementById('clInput');
+    const t=inp.value.trim(); if(!t) return;
+    S.items.push({id:'c'+Date.now(),cat:S.cat,text:t,who:document.getElementById('clWho').value,done:false,fixed:false});
+    inp.value=''; save(); renderList();
+    toast('加好啦 🐰');
+  };
+  document.getElementById('clInput').addEventListener('keydown',e=>{
+    if(e.key==='Enter') document.getElementById('clAdd').click();
+  });
+  document.getElementById('nameA').oninput=e=>{S.nameA=e.target.value||'我';save();renderList();};
+  document.getElementById('nameB').oninput=e=>{S.nameB=e.target.value||'TA';save();renderList();};
+  document.getElementById('clReset').onclick=()=>{S.items.forEach(i=>i.done=false);save();renderList();};
+  document.getElementById('clClearCustom').onclick=()=>{S.items=S.items.filter(i=>i.fixed);save();renderList();};
+
+  document.getElementById('clShare').onclick=()=>{
+    const code=packState();
+    const isWeb=location.protocol==='http:'||location.protocol==='https:';
+    const box=document.getElementById('pasteBox');
+    const inp=document.getElementById('clCode');
+    box.style.display='block'; inp.value=code; inp.focus(); inp.select();
+    toast(isWeb?'链接已生成并选中，Cmd/Ctrl+C 复制':'分享码已选中，Cmd/Ctrl+C 复制后发给 TA');
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      const text=isWeb?location.origin+location.pathname+'#/list?d='+code:code;
+      navigator.clipboard.writeText(text).catch(()=>{});
+    }
+  };
+  document.getElementById('clPaste').onclick=()=>{
+    const box=document.getElementById('pasteBox');
+    box.style.display=(box.style.display==='none'||!box.style.display)?'block':'none';
+    if(box.style.display==='block') document.getElementById('clCode').focus();
+  };
+  document.getElementById('clDoImport').onclick=()=>{
+    const v=document.getElementById('clCode').value.trim();
+    if(!v) return;
+    const code=v.indexOf('?d=')>=0?v.slice(v.indexOf('?d=')+3):v;
+    try{applyCode(dec(code));}catch(e){toast('分享码不完整，重新复制一次');return;}
+    document.getElementById('clCode').value='';
+    document.getElementById('pasteBox').style.display='none';
+    toast('已合并导入，勾选取并集 🎀');
+  };
+}
+
+/* ---- toast ---- */
+function toast(msg){
+  let t=document.getElementById('toast');
+  if(!t){t=document.createElement('div');t.id='toast';document.body.appendChild(t);}
+  t.textContent=msg;
+  requestAnimationFrame(()=>{t.style.opacity='1';});
+  clearTimeout(window.__toastT);
+  window.__toastT=setTimeout(()=>{t.style.opacity='0';},2600);
+}
+
+/* ---- share codec ---- */
+function enc(str){
+  return btoa(unescape(encodeURIComponent(str)))
+    .replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function dec(s){
+  s=s.replace(/-/g,'+').replace(/_/g,'/');
+  while(s.length%4) s+='=';
+  return decodeURIComponent(escape(atob(s)));
+}
+function packState(){
+  return enc(JSON.stringify({
+    v:3,a:S.nameA,b:S.nameB,
+    d:S.items.filter(i=>i.done).map(i=>i.id),
+    c:S.items.filter(i=>!i.fixed).map(i=>[i.cat,i.text,i.who,i.done?1:0])
+  }));
+}
+function applyCode(json){
+  const o=JSON.parse(json);
+  if(!o) return;
+  if(o.a) S.nameA=o.a;
+  if(o.b) S.nameB=o.b;
+  if(o.d) o.d.forEach(id=>{const it=S.items.find(x=>x.id===id);if(it) it.done=true;});
+  if(o.c) o.c.forEach(r=>{
+    const cat=r[0],text=r[1],who=r[2],done=!!r[3];
+    const hit=S.items.find(x=>x.cat===cat&&x.text===text);
+    if(hit) hit.done=hit.done||done;
+    else S.items.push({id:'c'+Math.random().toString(36).slice(2,9),cat,text,who:who||'both',done,fixed:false});
+  });
+  save();renderList();
+}
+function tryImport(){
+  const i=location.hash.indexOf('?d=');
+  if(i<0) return;
+  try{applyCode(dec(location.hash.slice(i+3)));}catch(e){return;}
+  history.replaceState(null,'','#/list');
+}
+
+/* ================= boot ================= */
+load();
+renderHome();
+DAYS.forEach(renderDay);
+bindList();
+renderList();
+show();
+tryImport();
+</script>
+</body>
+</html>
