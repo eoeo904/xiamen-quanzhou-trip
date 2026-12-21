@@ -808,6 +808,36 @@ function renderDay(day){
       +'</div></div>').join('')
     +'</div>').join('');
 
+  const ZAN=[
+    {n:'晴天家',loc:'顺济宫旁 · 仙气风',p:'40 元起 / 全妆 +50',
+     d:'就在妈祖庙（顺济宫）边上，网上说的「明星同款」多半指这家：花材配色柔和、花量足。妆造完出门就是红砖墙和老厝，不用再跑别处拍。',
+     a:'假期人最多的一家，必须提前约；约到上午头几档，阿姨手最稳。'},
+    {n:'白兰阿姨家',loc:'妈祖庙附近巷内 · 阿婆手艺',p:'40 元起',
+     d:'本地阿姨在自家院子做，传统渔女大裾衫，盘发紧实、走一天不散。不追求网红妆的话，这里最接近「真的蟳埔女」的样子。',
+     a:'位置在巷子里，导航到妈祖庙再问人最快；现金和微信都收。'},
+    {n:'七妹簪花',loc:'村里主街 · 衣服新 + 有女摄',p:'40 元起 / 跟拍 150–300 每小时',
+     d:'衣服款式新、号码全，店里有女摄影师跟拍，想一次把妆造和写真都解决，选这家最省事，出片也稳。',
+     a:'跟拍按小时算，先谈好拍几个点位、给多少张原片。'},
+    {n:'蟳埔女写生基地',loc:'村里 · 村民自营',p:'40–50 元',
+     d:'村民自己开的，价格实在、可以免费改衣，不做打包推销。预算优先、只想安静拍几张的话，这家最省心。',
+     a:'妆造偏朴素，想要浓妆或复杂发型要提前说。'}
+  ];
+  const zanHtml = day.id==='d3' ? ('<div class="block">'
+    +'<div class="block-t"><h3>簪花 · 挑一家</h3><span>FLOWERS</span></div>'
+    +'<p class="note">全村统一定价：40 元起 = 盘发 + 鲜花簪花围 + 1–2 套衣服，不限时；全妆 +50–100，跟拍 150–300/小时，衣服押金 200（还衣退）。差价不在价格，在花新不新、衣服新不新、阿姨细不细。</p>'
+    +ZAN.map(z=>'<div class="opt">'
+      +'<div class="on"><b>'+esc(z.n)+'</b><em>'+esc(z.p)+'</em></div>'
+      +'<p><b>'+esc(z.loc)+'</b> · '+esc(z.d)+'</p>'
+      +'<div class="ad">'+esc(z.a)+'</div>'
+      +'<div class="links">'
+        +'<a class="am" target="_blank" rel="noopener" href="'+amLink(z.n+' 蟳埔','泉州')+'">📍 高德</a>'
+        +'<a target="_blank" rel="noopener" href="'+dpLink(z.n,'泉州')+'">🍴 大众点评</a>'
+      +'</div></div>').join('')
+    +'<div class="alert" style="margin-top:16px"><b>预约：</b>1/2 是元旦假期周六，热门店当天不接散客。12/30 前在小红书私信或美团/点评下单，锁 <b>10:45</b> 那一档；到店先问清四件事——真花还是假花、含几套衣服、含不含全妆、押金多少。</div>'
+    +'<div class="alert" style="margin-top:10px;background:#FFF6E5;border-color:#FFE2A6"><b>避坑：</b>村口「10 元簪花」是引流，进店租衣、补花、拍照层层加价，最后 200+，且多是塑料假花。看花茎有没有水、当天新不新；花蔫了当场让阿姨补，花围要密（3–5 圈）才上镜。</div>'
+    +'<p class="note" style="margin-top:12px">流程：10:45 到店选衣 15 分钟 → 盘发 10–20 分钟 → 全妆 40 分钟 → 12:00 出门拍蚵壳厝、顺济宫红墙、渔港 → 12:20 换回衣服退押金 → 12:30 打车回古城吃饭。</p>'
+    +'</div>') : '';
+
   const altHtml=day.alt?('<div class="block">'
     +'<div class="block-t"><h3>备选方案</h3><span>PLAN B</span></div>'
     +'<div class="alt">'
@@ -841,6 +871,7 @@ function renderDay(day){
         +'<div class="block"><div class="block-t"><h3>吃 · 每餐几个选择</h3><span>EAT</span></div>'
           +mealHtml
           +(day.note?'<p class="note">'+esc(day.note)+'</p>':'')+'</div>'
+        +zanHtml
         +altHtml
       +'</div>'
     +'</div>';
